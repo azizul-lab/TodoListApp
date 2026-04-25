@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TodoList App</string>
+    <string name="permission_camera_rationale">Izin kamera diperlukan untuk melampirkan foto pada tugas.</string>
+</resources>
